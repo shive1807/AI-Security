@@ -32,7 +32,17 @@ class SecurityScanner:
                     matched_pattern=pattern
                 )
 
-        return SecurityResult(
+        return SecurityResult(                  
             safe=True,
             reason="No known injection pattern detected."
         )
+
+    def inspect_user_input(self, text):
+        pass
+
+    def inspect_document(self, content):
+        pass
+
+    def inspect_url_content(self, content):
+        pass
+    

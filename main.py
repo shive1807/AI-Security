@@ -73,7 +73,7 @@ def main():
             answer = ask_ai(question)
             print("\nAI:", answer)
 
-        except Exception as error:
+        except Exception as error:      
             print(f"\nError: {error}")
 
 
