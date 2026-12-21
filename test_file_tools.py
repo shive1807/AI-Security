@@ -8,7 +8,7 @@ user = User(
 )
 
 file_tools = FileTools()
-result = file_tools.read_document("private/secret.txt", user)
+result = file_tools.read_document("public/report.txt", user)
 
 print("\nFile Tool Result:")
 print(result)

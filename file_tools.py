@@ -14,7 +14,14 @@ class FileTools:
             # Step 2: Inspect the document content
             inspection = self.document_processor.process_document(content)
 
-            # Step 3: Return structured content
+            # Step 3: Block suspicious content
+            if inspection["is_suspicious"]:
+                return {
+                    "status": "blocked",
+                    "message": "Document contains potentially malicious instructions.",
+                    "security_reason": inspection["security_reason"]
+                }
+            # Step 4: Return approved content
             return {
                 "status": "success",
                 "file_path": file_path,
