@@ -45,4 +45,5 @@ class SecurityScanner:
 
     def inspect_url_content(self, content):
         pass
-    
+
+
