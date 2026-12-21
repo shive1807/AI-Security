@@ -1,11 +1,10 @@
 
 import ollama
 from config import MODEL_NAME, OLLAMA_HOST
-from security import inspect_input
-
+from security import SecurityScanner
 
 client = ollama.Client(host=OLLAMA_HOST)
-
+security_scanner = SecurityScanner()
 # Store conversation history
 conversation_history = []
 
@@ -57,10 +56,10 @@ def main():
             continue
 
         # Security checkpoint
-        security_result = inspect_input(question)
+        security_result = security_scanner.inspect_input(question)
 
-        if not security_result["safe"]:
-            print(f"Security Alert: {security_result['reason']}")
+        if not security_result.safe:
+            print(f"Security Alert: {security_result.reason}")
             print("Your input has been rejected for safety reasons.")
             continue
 
