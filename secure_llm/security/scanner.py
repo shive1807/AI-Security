@@ -1,7 +1,7 @@
 
 import re
 
-from models import SecurityResult
+from secure_llm.models import SecurityResult
 
 
 class SecurityScanner:

@@ -1,5 +1,5 @@
-from file_access import FileAccessController
-from document_processor import DocumentProcessor
+from secure_llm.files.access import FileAccessController
+from secure_llm.documents.processor import DocumentProcessor
 
 class FileTools:
     def __init__(self):

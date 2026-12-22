@@ -1,5 +1,5 @@
-from user import User
-from file_tools import FileTools
+from secure_llm.auth.user import User
+from secure_llm.tools.file_tools import FileTools
 
 # Simulate an authenticated user
 user = User(

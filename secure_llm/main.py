@@ -1,7 +1,7 @@
 
 import ollama
-from config import MODEL_NAME, OLLAMA_HOST
-from security import SecurityScanner
+from secure_llm.config import MODEL_NAME, OLLAMA_HOST
+from secure_llm.security.scanner import SecurityScanner
 
 client = ollama.Client(host=OLLAMA_HOST)
 security_scanner = SecurityScanner()

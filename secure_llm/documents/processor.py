@@ -1,5 +1,5 @@
 
-from security import SecurityScanner
+from secure_llm.security.scanner import SecurityScanner
 
 
 class DocumentProcessor:

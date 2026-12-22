@@ -2,9 +2,9 @@
 import json
 import ollama
 
-from config import MODEL_NAME, OLLAMA_HOST
-from user import User
-from file_tools import FileTools
+from secure_llm.config import MODEL_NAME, OLLAMA_HOST
+from secure_llm.auth.user import User
+from secure_llm.tools.file_tools import FileTools
 
 MAX_TOOL_ROUNDS = 3
 

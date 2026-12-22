@@ -1,5 +1,5 @@
-from user import User
-from file_access import FileAccessController
+from secure_llm.auth.user import User
+from secure_llm.files.access import FileAccessController
 
 user = User(
     user_id="user1",
